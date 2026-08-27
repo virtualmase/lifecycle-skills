@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "name": "Lifecycle Skills",
+  "description": "Open, evidence-led skills for prototype, build, sweep, grow, maintain, and UX/UI/CX market-intelligence work.",
+  "skills": [
+    {
+      "id": "prototype",
+      "title": "Prototype",
+      "path": "skills/prototype/SKILL.md",
+      "category": "learning",
+      "summary": "Create small, reversible demonstrations that reduce uncertainty."
+    },
+    {
+      "id": "builder",
+      "title": "Builder",
+      "path": "skills/builder/SKILL.md",
+      "category": "implementation",
+      "summary": "Implement reviewed specifications as portable, accessible systems."
+    },
+    {
+      "id": "sweeper",
+      "title": "Sweeper",
+      "path": "skills/sweeper/SKILL.md",
+      "category": "stewardship",
+      "summary": "Safely remove stale content and repository debt while preserving provenance."
+    },
+    {
+      "id": "grower",
+      "title": "Grower",
+      "path": "skills/grower/SKILL.md",
+      "category": "community",
+      "summary": "Grow discovery and participation through transparent, useful distribution."
+    },
+    {
+      "id": "maintainer",
+      "title": "Maintainer",
+      "path": "skills/maintainer/SKILL.md",
+      "category": "stewardship",
+      "summary": "Preserve availability, integrity, and release discipline after launch."
+    },
+    {
+      "id": "ux-ui-cx-market-intelligence",
+      "title": "UX/UI/CX Market Intelligence",
+      "path": "skills/ux-ui-cx-market-intelligence/SKILL.md",
+      "category": "research",
+      "summary": "Research digital experiences and create evidence-led, measurable improvement proposals."
+    }
+  ]
+}

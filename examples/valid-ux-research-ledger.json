@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "research_id": "UXR-2026-0001",
+  "property": "Example public resource",
+  "review_date": "2026-08-27",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "tier": 4,
+      "locator": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "accessed_on": "2026-08-27",
+      "question": "Which accessibility baseline should inform the review?",
+      "observation": "WCAG 2 provides a testable accessibility framework for web content.",
+      "limitations": "This is a general standard and does not establish conformance for the example resource."
+    },
+    {
+      "id": "SRC-002",
+      "tier": 5,
+      "locator": "synthetic://expert-review/example-entry-path",
+      "accessed_on": "2026-08-27",
+      "question": "What is an exploratory improvement opportunity?",
+      "observation": "The first screen presents multiple equally weighted actions.",
+      "limitations": "This synthetic expert observation needs validation with target users."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "OPP-001",
+      "hypothesis": "If the primary action is clarified and supporting options are grouped, first-time visitors may find the intended next step with less effort.",
+      "source_ids": ["SRC-001", "SRC-002"],
+      "primary_metric": "Completion of the defined first-visit task",
+      "guardrail_metric": "Keyboard and zoom task completion must not decline",
+      "owner": "Experience lead",
+      "status": "proposed",
+      "user_impact": 4,
+      "evidence_strength": 2,
+      "confidence": 2,
+      "effort": 2,
+      "reversibility": 5,
+      "risk": 2
+    }
+  ]
+}
